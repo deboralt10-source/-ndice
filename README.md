@@ -1,1 +1,1 @@
-# -ndice
+# -indice
